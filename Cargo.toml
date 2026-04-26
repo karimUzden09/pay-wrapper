@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/payments",
+    "crates/payments-yookassa",
+]
+
+[workspace.package]
+edition = "2024"
+
+[workspace.dependencies]
+payments-yookassa = { path = "crates/payments-yookassa" }
+rust_decimal = { version = "1", features = ["serde-with-str"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
